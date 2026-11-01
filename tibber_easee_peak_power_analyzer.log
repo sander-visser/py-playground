@@ -833,95 +833,83 @@ With two daily cycles if 100% efficient (incl VAT):
 Note: Arbitrage is not relevant as month when battery is used for solar storage.
 
 
-Scanning home of Sander Visser
-Scanning peak power 2025-10-01 00:00:00+02:00 - 2025-10-31 22:00:00+01:00...
-Warn: Lost 6 EV measurements during at 2025-10-01 13:15:00+00:00
-Peak hourly EV charge rate: 5.235 kWh/h.
-Peak EV energy: 2.750 kWh per 15 min.
-Charged for 8265 minutes. Avg rate: 4.057 kW.
-Month peak power incl EV: 5.545 at 2025-10-12 05:00:00+02:00
-Energy used 922.99 (High: 209.00, Low: 713.98) kWh at energy cost of 655.50 SEK (incl VAT and surcharges) (avg price: 0.710)
-Max energy per day excl EV: 47.339 kWh @ 2025-10-05T22:00:00+00:00. 1.739 kWh used when daily average energy need is above 1.9 kWh/h
-Min hourly energy 0.202 kWh (avg of 10)
-Plus EV energy used 558.90 (High: 32.38, Low: 526.53) kWh at energy cost of 211.42 SEK (incl VAT and surcharges) (avg price: 0.378 (excl grid rewards), 0.092 incl GR)
-Under utilized charge capacity 21:00 - 05:59 is 162.85 kWh at 0.19 SEK/kWh avg price
+Month peak power incl EV: 13.618 at 2026-10-14 02:00:00+00:00
+Energy used excl EV 1642.11 (High: 565.14, Low: 1076.97) kWh at energy cost of 1195.42 SEK (incl VAT and surcharges) (avg price: 0.728)
+Max energy per day excl EV: 98.676 kWh @ 2026-10-26T00:00:00+00:00.
+Max energy per day excl EV: 96.217 kWh @ 2026-10-11T00:00:00+00:00.
+Max energy per day excl EV: 79.755 kWh @ 2026-10-15T00:00:00+00:00.
+329.593 kWh used when daily average energy need is above 1.9 kWh/h
+Min hourly energy 0.118 kWh (avg of 10)
+EV energy used 236.17 kWh at energy cost of 157.71 SEK (incl VAT and surcharges) (avg price: 0.668)
+EV Distribution pattern: high: 75.10. low: 161.07. q1_kwh: 61.91. q2_kwh: 48.38. q3_kwh: 63.05. q4_kwh: 62.84. cost_q1: 22.41. cost_q2: 12.90. cost_q3: 19.14. cost_q4: 21.38. Avg spot price q1 excl VAT and fees: 0.36. Avg spot price q2 excl VAT and fees: 0.27. Avg spot price q3 excl VAT and fees: 0.30. Avg spot price q4 excl VAT and fees: 0.34.
+Underutilized EV charge capacity 21:00 - 06:59 is 1094.40 kWh at 0.30 SEK/kWh avg price
 
 Top ten peak power hours with EV charging excluded:
 
-High cost peaks - weekdays at [6, 7, 8, 9, 10, 16, 17, 18, 19, 20] :00 - :59
-Peak of 3.063 kWh/h has occured at 2025-10-24 18:00:00+02:00
-Peak of 2.893 kWh/h has occured at 2025-10-23 06:00:00+02:00
-Peak of 2.782 kWh/h has occured at 2025-10-07 19:00:00+02:00
-Peak of 2.762 kWh/h has occured at 2025-10-06 06:00:00+02:00
-Peak of 2.732 kWh/h has occured at 2025-10-13 06:00:00+02:00
-Peak of 2.713 kWh/h has occured at 2025-10-24 06:00:00+02:00
-Peak of 2.679 kWh/h has occured at 2025-10-02 16:00:00+02:00
-Peak of 2.515 kWh/h has occured at 2025-10-23 18:00:00+02:00
-Peak of 2.337 kWh/h has occured at 2025-10-31 16:00:00+01:00
-Peak of 2.280 kWh/h has occured at 2025-10-31 09:00:00+01:00
+High cost peaks - at [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] :00 - :59
+Peak of 11.668 kWh/h has occured at 2026-10-14 07:00:00+00:00
+Peak of 7.045 kWh/h has occured at 2026-10-31 12:00:00+00:00
+Peak of 5.769 kWh/h has occured at 2026-10-10 11:00:00+00:00
+Peak of 5.343 kWh/h has occured at 2026-10-18 13:00:00+00:00
+Peak of 4.987 kWh/h has occured at 2026-10-10 15:00:00+00:00
+Peak of 4.979 kWh/h has occured at 2026-10-17 20:00:00+00:00
+Peak of 4.913 kWh/h has occured at 2026-10-27 20:00:00+00:00
+Peak of 4.869 kWh/h has occured at 2026-10-19 19:00:00+00:00
+Peak of 4.843 kWh/h has occured at 2026-10-11 10:00:00+00:00
+Peak of 4.688 kWh/h has occured at 2026-10-23 20:00:00+00:00
 
 Low cost peaks:
-Peak of 5.078 kWh/h has occured at 2025-10-05 15:00:00+02:00
-Peak of 4.567 kWh/h has occured at 2025-10-05 16:00:00+02:00
-Peak of 4.511 kWh/h has occured at 2025-10-10 02:00:00+02:00
-Peak of 4.440 kWh/h has occured at 2025-10-30 22:00:00+01:00
-Peak of 4.407 kWh/h has occured at 2025-10-03 03:00:00+02:00
-Peak of 4.373 kWh/h has occured at 2025-10-09 01:00:00+02:00
-Peak of 4.360 kWh/h has occured at 2025-10-03 04:00:00+02:00
-Peak of 4.191 kWh/h has occured at 2025-10-14 02:00:00+02:00
-Peak of 4.147 kWh/h has occured at 2025-10-21 04:00:00+02:00
-Peak of 4.065 kWh/h has occured at 2025-10-30 12:00:00+01:00
+Peak of 13.618 kWh/h has occured at 2026-10-14 02:00:00+00:00
+Peak of 13.072 kWh/h has occured at 2026-10-14 01:00:00+00:00
+Peak of 12.105 kWh/h has occured at 2026-10-14 03:00:00+00:00
+Peak of 12.056 kWh/h has occured at 2026-10-15 23:00:00+00:00
+Peak of 11.884 kWh/h has occured at 2026-10-25 02:00:00+00:00
+Peak of 11.424 kWh/h has occured at 2026-10-21 03:00:00+00:00
+Peak of 11.419 kWh/h has occured at 2026-10-25 00:00:00+00:00
+Peak of 11.225 kWh/h has occured at 2026-10-13 23:00:00+00:00
+Peak of 11.133 kWh/h has occured at 2026-10-03 23:00:00+00:00
+Peak of 10.677 kWh/h has occured at 2026-10-03 22:00:00+00:00
 
 Power use distribution with EV charging excluded. High is weekdays when power tariff is active:
- 6- 7 High Avg: 1.29 kW @1.06 (flat avg: 1.13) SEK/kWh. Peak: 2.89 kWh/h
- 7- 8 High Avg: 0.70 kW @1.65 (flat avg: 1.65) SEK/kWh. Peak: 1.63 kWh/h
- 8- 9 High Avg: 0.42 kW @1.68 (flat avg: 1.74) SEK/kWh. Peak: 2.03 kWh/h
- 9-10 High Avg: 0.42 kW @1.38 (flat avg: 1.45) SEK/kWh. Peak: 2.28 kWh/h
-10-11 High Avg: 0.48 kW @1.19 (flat avg: 1.25) SEK/kWh. Peak: 2.22 kWh/h
-16-17 High Avg: 1.02 kW @1.19 (flat avg: 1.20) SEK/kWh. Peak: 2.68 kWh/h
-17-18 High Avg: 1.30 kW @1.52 (flat avg: 1.45) SEK/kWh. Peak: 2.18 kWh/h
-18-19 High Avg: 1.07 kW @1.47 (flat avg: 1.70) SEK/kWh. Peak: 3.06 kWh/h
-19-20 High Avg: 1.22 kW @1.42 (flat avg: 1.63) SEK/kWh. Peak: 2.78 kWh/h
-20-21 High Avg: 1.17 kW @1.16 (flat avg: 1.19) SEK/kWh. Peak: 1.78 kWh/h
- 0- 1  Low Avg: 0.94 kW @0.47 (flat avg: 0.54) SEK/kWh. Peak: 3.52 kWh/h
- 1- 2  Low Avg: 1.36 kW @0.45 (flat avg: 0.50) SEK/kWh. Peak: 4.37 kWh/h
- 2- 3  Low Avg: 1.90 kW @0.52 (flat avg: 0.46) SEK/kWh. Peak: 4.51 kWh/h
- 3- 4  Low Avg: 1.82 kW @0.51 (flat avg: 0.45) SEK/kWh. Peak: 4.41 kWh/h
- 4- 5  Low Avg: 2.08 kW @0.49 (flat avg: 0.48) SEK/kWh. Peak: 4.36 kWh/h
- 5- 6  Low Avg: 1.39 kW @0.53 (flat avg: 0.61) SEK/kWh. Peak: 3.41 kWh/h
- 6- 7  Low Avg: 1.50 kW @0.24 (flat avg: 0.23) SEK/kWh. Peak: 2.87 kWh/h
- 7- 8  Low Avg: 1.56 kW @0.24 (flat avg: 0.25) SEK/kWh. Peak: 3.05 kWh/h
- 8- 9  Low Avg: 1.14 kW @0.33 (flat avg: 0.32) SEK/kWh. Peak: 1.50 kWh/h
- 9-10  Low Avg: 1.18 kW @0.38 (flat avg: 0.32) SEK/kWh. Peak: 1.83 kWh/h
-10-11  Low Avg: 0.99 kW @0.24 (flat avg: 0.29) SEK/kWh. Peak: 1.75 kWh/h
-11-12  Low Avg: 0.85 kW @0.64 (flat avg: 0.87) SEK/kWh. Peak: 2.86 kWh/h
-12-13  Low Avg: 1.41 kW @0.64 (flat avg: 0.79) SEK/kWh. Peak: 4.07 kWh/h
-13-14  Low Avg: 1.49 kW @0.63 (flat avg: 0.75) SEK/kWh. Peak: 3.85 kWh/h
-14-15  Low Avg: 1.46 kW @0.56 (flat avg: 0.79) SEK/kWh. Peak: 3.90 kWh/h
-15-16  Low Avg: 1.26 kW @0.67 (flat avg: 0.88) SEK/kWh. Peak: 5.08 kWh/h
-16-17  Low Avg: 1.73 kW @0.33 (flat avg: 0.41) SEK/kWh. Peak: 4.57 kWh/h
-17-18  Low Avg: 1.65 kW @0.44 (flat avg: 0.51) SEK/kWh. Peak: 3.79 kWh/h
-18-19  Low Avg: 1.66 kW @0.56 (flat avg: 0.60) SEK/kWh. Peak: 3.63 kWh/h
-19-20  Low Avg: 1.70 kW @0.58 (flat avg: 0.57) SEK/kWh. Peak: 3.36 kWh/h
-20-21  Low Avg: 1.10 kW @0.47 (flat avg: 0.45) SEK/kWh. Peak: 1.88 kWh/h
-21-22  Low Avg: 1.05 kW @0.69 (flat avg: 0.82) SEK/kWh. Peak: 3.72 kWh/h
-22-23  Low Avg: 1.13 kW @0.50 (flat avg: 0.70) SEK/kWh. Peak: 4.44 kWh/h
-23-24  Low Avg: 1.22 kW @0.46 (flat avg: 0.58) SEK/kWh. Peak: 3.80 kWh/h
+ 7- 8 High Avg: 1.21 kW @1.04 (flat avg: 1.31) SEK/kWh. Peak: 11.67 kWh/h
+ 8- 9 High Avg: 0.93 kW @1.14 (flat avg: 1.40) SEK/kWh. Peak: 3.16 kWh/h
+ 9-10 High Avg: 0.94 kW @1.08 (flat avg: 1.31) SEK/kWh. Peak: 3.03 kWh/h
+10-11 High Avg: 0.86 kW @0.96 (flat avg: 1.17) SEK/kWh. Peak: 4.84 kWh/h
+11-12 High Avg: 1.22 kW @0.76 (flat avg: 1.05) SEK/kWh. Peak: 5.77 kWh/h
+12-13 High Avg: 1.67 kW @0.96 (flat avg: 0.99) SEK/kWh. Peak: 7.04 kWh/h
+13-14 High Avg: 1.67 kW @0.91 (flat avg: 0.96) SEK/kWh. Peak: 5.34 kWh/h
+14-15 High Avg: 1.69 kW @0.89 (flat avg: 1.02) SEK/kWh. Peak: 4.62 kWh/h
+15-16 High Avg: 1.47 kW @0.86 (flat avg: 1.18) SEK/kWh. Peak: 4.99 kWh/h
+16-17 High Avg: 1.23 kW @1.34 (flat avg: 1.42) SEK/kWh. Peak: 4.19 kWh/h
+17-18 High Avg: 1.37 kW @1.53 (flat avg: 1.63) SEK/kWh. Peak: 4.08 kWh/h
+18-19 High Avg: 1.44 kW @1.50 (flat avg: 1.65) SEK/kWh. Peak: 3.89 kWh/h
+19-20 High Avg: 1.41 kW @1.25 (flat avg: 1.47) SEK/kWh. Peak: 4.87 kWh/h
+20-21 High Avg: 1.11 kW @1.05 (flat avg: 1.23) SEK/kWh. Peak: 4.98 kWh/h
+ 0- 1  Low Avg: 3.79 kW @0.34 (flat avg: 0.75) SEK/kWh. Peak: 11.42 kWh/h
+ 1- 2  Low Avg: 3.88 kW @0.40 (flat avg: 0.71) SEK/kWh. Peak: 13.07 kWh/h
+ 2- 3  Low Avg: 4.64 kW @0.53 (flat avg: 0.70) SEK/kWh. Peak: 13.62 kWh/h
+ 3- 4  Low Avg: 4.74 kW @0.50 (flat avg: 0.69) SEK/kWh. Peak: 12.11 kWh/h
+ 4- 5  Low Avg: 3.75 kW @0.65 (flat avg: 0.71) SEK/kWh. Peak: 10.32 kWh/h
+ 5- 6  Low Avg: 2.47 kW @0.61 (flat avg: 0.78) SEK/kWh. Peak: 10.04 kWh/h
+ 6- 7  Low Avg: 2.33 kW @0.58 (flat avg: 1.07) SEK/kWh. Peak: 9.82 kWh/h
+21-22  Low Avg: 1.26 kW @1.03 (flat avg: 1.03) SEK/kWh. Peak: 5.78 kWh/h
+22-23  Low Avg: 3.56 kW @0.59 (flat avg: 0.92) SEK/kWh. Peak: 10.68 kWh/h
+23-24  Low Avg: 4.32 kW @0.56 (flat avg: 0.80) SEK/kWh. Peak: 12.06 kWh/h
 
-Estimated value from 4.5 kWp solar installation when combined with 7.0 kWh energy storage cycle count used 10.4 (excl energy tax and network transfer cost, incl VAT. Note: Assuming broker fee and network benefit cancel each other out)
+Estimated value from 4.5 kWp solar installation when combined with 7.0 kWh energy storage cycle count used 10.1 (excl energy tax and network transfer cost, incl VAT. Note: Assuming broker fee and network benefit cancel each other out)
 Min solar power required for production: 140 W / m2
-Analysed with database until: 2025-12-30 00:00:00+00:00
-Export: 0.92 kWh - valued at 1.20 SEK (incl VAT)
-Self use: 155.60 (High: 47.18, Low: 108.42) kWh - valued at 162.29 SEK (incl VAT)
-EV direct solar use 25.26 kWh
-EV could have direct used another 0.92 kWh on weekends and weekdays before 8:00 and after 16:00
+Analysed with database until: 2026-11-01 06:00:00+00:00
+Export: 0.84 kWh - valued at 0.78 SEK (incl VAT)
+Self use: 137.32 (High: 133.31, Low: 4.01) kWh - valued at 153.25 SEK (incl VAT)
+EV direct solar use 7.25 kWh
+EV could have direct used another 0.00 kWh on weekends and weekdays before 8:00 and after 16:00
 
-Self use arbitrage profit possible with 7.0 kWh battery:
+Self use and resale arbitrage profit possible with 7.0 kWh battery:
 With one daily cycle if 100% efficient (incl VAT):
-  191.89 SEK.
+  231.89 SEK (0.00 kWh unused potential)
 With two daily cycles if 100% efficient (incl VAT):
-  94.45 SEK from morning cycle.
-  110.92 SEK from afternoon cycle.
+  87.47 SEK from morning cycle. (0.60 kWh unused potential)
+  170.46 SEK from afternoon cycle. (0.00 kWh unused potential)
 Note: Arbitrage is not relevant as month when battery is used for solar storage.
 
 
